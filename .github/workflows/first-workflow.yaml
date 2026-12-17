@@ -25,7 +25,7 @@ jobs:
     - name: echo a string
       run: Write-Output "Windows Job"
     - name: Error Step
-      run: doesnotexits
+      run: doesnotexitssss
 'on':
   push: null
   workflow_dispatch: null
